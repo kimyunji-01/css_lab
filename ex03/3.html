@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        main div {
+            padding: 10px;
+            text-align: center;
+            display: grid;
+            justify-content: center;
+            background-color: rgb(238, 238, 238);
+        }
+
+        .location {
+            display: grid;
+            grid-template-columns: auto auto auto;
+            justify-content: center;
+            gap: 10px;
+
+        }
+
+        .location div {
+            width: 300px;
+            height: 300px;
+
+        }
+
+        .sanf {
+            background-image: url(/ex03/london.jpg);
+            object-fit: cover;
+            font-size: x-large;
+            color: aliceblue;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .newy {
+            background-image: url(/ex03/london.jpg);
+            object-fit: cover;
+            font-size: x-large;
+            color: aliceblue;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .lond {
+            background-image: url(/ex03/london.jpg);
+            object-fit: cover;
+            font-size: x-large;
+            color: aliceblue;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .napa {
+            background-image: url(/ex03/london.jpg);
+            object-fit: cover;
+            font-size: x-large;
+            color: aliceblue;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .sono {
+            background-image: url(/ex03/london.jpg);
+            object-fit: cover;
+            font-size: x-large;
+            color: aliceblue;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .sanf2 {
+            background-image: url(/ex03/london.jpg);
+            object-fit: cover;
+            font-size: x-large;
+            color: aliceblue;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button:active {
+            transform: translateY(2px);
+            filter: brightness(0.9);
+        }
+
+        button {
+            width: 250px;
+            height: 50px;
+            border-radius: 5px;
+            font-weight: 900;
+            font-size: medium;
+            background-image: linear-gradient(to bottom, rgb(255, 94, 0), rgb(58, 33, 4));
+            color: white;
+            border: none;
+        }
+
+        h1 {
+            color: rgb(255, 72, 0);
+            font-weight: 900;
+        }
+
+        p {
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <section>
+            <div class="title1">
+                <h1>Meet Guidebooks</h1>
+                <p>Discover hundreds of local spots recommended by Airbnb hosts</p>
+            </div>
+            <div class="location">
+                <div class="sanf">San Francisco</div>
+                <div class="newy">New York</div>
+                <div class="lond">London</div>
+            </div>
+            <div><button>See All Guidebooks</button></div>
+
+            <div class="title2">
+                <h1>Just for the weekend</h1>
+                <p>Discover new, inspiring places close to home.</p>
+            </div>
+            <div class="location">
+                <div class="napa">Napa</div>
+                <div class="sono">Sonoma</div>
+                <div class="sanf2">San Francisco</div>
+            </div>
+            <div><button>See all Destinations</button></div>
+
+        </section>
+    </main>
+</body>
+
+</html>
